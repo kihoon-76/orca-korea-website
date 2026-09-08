@@ -22,12 +22,17 @@ export const metadata: Metadata = {
     "CNSL",
     "global trading Korea",
   ],
-  metadataBase: new URL("https://orca-korea.com"),
+  metadataBase: new URL("https://www.orca-korea.com"),
+  verification: {
+    other: {
+      "naver-site-verification": "2827ec15b55765581527f3384a64d09fdd3b0ff5",
+    },
+  },
   openGraph: {
     title: "ORCA KOREA",
     description:
       "Sustainable bioenergy feedstocks and global trading expertise from Korea.",
-    url: "https://orca-korea.com",
+    url: "https://www.orca-korea.com",
     siteName: "ORCA KOREA",
     locale: "en_US",
     type: "website",
