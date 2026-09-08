@@ -14,7 +14,7 @@ export function Hero() {
           <div className="max-w-xl rounded-xl border border-white/18 bg-white p-6 shadow-premium md:p-8">
             <Image
               src="/orca-logo.png"
-              alt="ORCA KOREA"
+              alt="오르카코리아 ORCA KOREA"
               width={548}
               height={326}
               priority
@@ -22,9 +22,9 @@ export function Hero() {
             />
           </div>
           <p className="mt-7 max-w-2xl text-lg leading-8 text-white/74 md:text-xl">
-            ORCA KOREA connects reliable biofuel feedstocks with global partners
-            through sustainable sourcing, quality-focused trading, and international
-            market expertise.
+            오르카코리아(ORCA KOREA)는 신뢰할 수 있는 바이오연료 원료와 글로벌
+            파트너를 연결합니다. We support sustainable sourcing, quality-focused
+            trading, and international market expertise.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Link
@@ -44,10 +44,10 @@ export function Hero() {
         <div className="relative">
           <div className="rounded-lg border border-white/12 bg-white/8 p-7 shadow-premium backdrop-blur-md md:p-9">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">
-              ORCA KOREA
+              오르카코리아 · ORCA KOREA
             </p>
             <h1 className="mt-5 text-balance text-4xl font-semibold leading-tight text-white md:text-6xl">
-              Sustainable Bioenergy Feedstocks. Global Trading Expertise.
+              오르카코리아 | Sustainable Bioenergy Feedstocks. Global Trading Expertise.
             </h1>
             <p className="mt-6 text-base leading-8 text-white/70">
               Feedstock trading, quality control, and global logistics support for
