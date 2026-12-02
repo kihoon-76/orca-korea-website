@@ -143,32 +143,47 @@ export default function Home() {
 
       <section className="bg-seafoam px-5 py-24 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-            <div>
-              <SectionHeading
-                eyebrow="GLOBAL PRESENCE"
-                title={en ? "Global partnerships built in the market" : "현장에서 쌓아가는 글로벌 파트너십"}
-                description={en ? "We engage directly with buyers, suppliers and energy partners across the global biofuel market." : "국제 바이오연료 시장의 흐름을 직접 확인하고, 구매자·공급자·에너지 파트너와 실질적인 협력 기회를 만들어갑니다."}
-              />
-              <div className="mt-9 flex flex-wrap gap-3">
+          <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+            <SectionHeading
+              eyebrow="GLOBAL PRESENCE"
+              title={en ? "Global partnerships built in the market" : "현장에서 쌓아가는 글로벌 파트너십"}
+              description={en ? "We engage directly with buyers, suppliers and energy partners across the global biofuel market." : "국제 바이오연료 시장의 흐름을 직접 확인하고, 구매자·공급자·에너지 파트너와 실질적인 협력 기회를 만들어갑니다."}
+            />
+            <div className="lg:text-right">
+              <div className="flex flex-wrap gap-3 lg:max-w-xl lg:justify-end">
                 {(en ? ["Asia", "Europe", "Americas", "Middle East", "Southeast Asia", "China"] : ["아시아", "유럽", "미주", "중동", "동남아시아", "중국"]).map((region) => (
                   <span key={region} className="rounded-full border border-emerald/20 bg-white px-4 py-2 text-sm font-semibold text-emerald">
                     {region}
                   </span>
                 ))}
               </div>
-              <Link href="/global-trading" className="mt-9 inline-flex rounded-full bg-emerald px-6 py-3 text-sm font-semibold text-white transition hover:bg-navy">
+              <Link href="/global-trading" className="mt-6 inline-flex rounded-full bg-emerald px-6 py-3 text-sm font-semibold text-white transition hover:bg-navy">
                 {en ? "Global trading capabilities" : "글로벌 무역 역량"}
               </Link>
             </div>
-            <div className="grid gap-5 sm:grid-cols-[1.2fr_0.8fr]">
-              <div className="relative min-h-[470px] overflow-hidden rounded-[2rem]">
-                <Image src="/global-team.webp" alt={en ? "ORCA KOREA team at a global biofuel conference" : "글로벌 바이오연료 콘퍼런스에 참가한 오르카코리아 팀"} fill sizes="(min-width: 1024px) 42vw, 100vw" className="object-cover object-center" />
-              </div>
-              <div className="relative min-h-[300px] overflow-hidden rounded-[2rem] sm:min-h-[470px]">
-                <Image src="/about-conference.webp" alt={en ? "ORCA KOREA presentation at Argus Biofuels & Feedstocks Asia Conference" : "Argus Biofuels & Feedstocks Asia Conference에서 발표하는 오르카코리아"} fill sizes="(min-width: 1024px) 24vw, 100vw" className="object-cover object-center" />
-              </div>
-            </div>
+          </div>
+
+          <div className="mt-14 space-y-8">
+            <figure className="overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2 shadow-[0_24px_60px_rgba(10,36,49,0.12)] sm:p-3">
+              <Image
+                src="/global-team.webp"
+                alt={en ? "ORCA KOREA team at a global biofuel conference" : "글로벌 바이오연료 콘퍼런스에 참가한 오르카코리아 팀"}
+                width={748}
+                height={462}
+                sizes="(min-width: 1280px) 1216px, 100vw"
+                className="h-auto w-full rounded-[1.5rem] object-contain"
+              />
+            </figure>
+            <figure className="mx-auto w-full max-w-4xl overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2 shadow-[0_24px_60px_rgba(10,36,49,0.12)] sm:p-3">
+              <Image
+                src="/about-conference.webp"
+                alt={en ? "ORCA KOREA presentation at Argus Biofuels & Feedstocks Asia Conference" : "Argus Biofuels & Feedstocks Asia Conference에서 발표하는 오르카코리아"}
+                width={2200}
+                height={2934}
+                sizes="(min-width: 1024px) 896px, 100vw"
+                className="h-auto w-full rounded-[1.5rem] object-contain"
+              />
+            </figure>
           </div>
         </div>
       </section>
