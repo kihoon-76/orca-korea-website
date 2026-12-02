@@ -1,11 +1,17 @@
+"use client";
+
 import Link from "next/link";
-import type { Product } from "@/data/products";
+import { productEnglish, type Product } from "@/data/products";
+import { useLanguage } from "@/components/LanguageProvider";
 
 type ProductCardProps = {
   product: Product;
 };
 
 export function ProductCard({ product }: ProductCardProps) {
+  const { language } = useLanguage();
+  const en = language === "en";
+  const translated = productEnglish[product.slug];
   return (
     <article
       id={product.slug}
@@ -16,15 +22,15 @@ export function ProductCard({ product }: ProductCardProps) {
           <div className="h-1.5 w-14 rounded-full bg-gradient-to-r from-emerald to-mint" />
           <span className="rounded-full bg-seafoam px-3 py-1 text-xs font-bold text-emerald">BIO FEEDSTOCK</span>
         </div>
-        <h3 className="text-2xl font-bold text-navy">{product.name}</h3>
-        <p className="mt-1 text-sm font-semibold text-emerald">{product.enName}</p>
-        <p className="mt-4 text-base leading-7 text-slate-600">{product.description}</p>
+        <h3 className="text-2xl font-bold text-navy">{en ? product.enName : product.name}</h3>
+        <p className="mt-1 text-sm font-semibold text-emerald">{en ? "Sustainable feedstock" : product.enName}</p>
+        <p className="mt-4 text-base leading-7 text-slate-600">{en ? translated.description : product.description}</p>
         <div className="mt-6">
           <p className="text-sm font-semibold text-navy">
-            주요 활용 분야
+            {en ? "Key applications" : "주요 활용 분야"}
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {product.applications.map((application) => (
+            {(en ? translated.applications : product.applications).map((application) => (
               <span
                 key={application}
                 className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600"
@@ -39,7 +45,7 @@ export function ProductCard({ product }: ProductCardProps) {
         href={`/products#${product.slug}`}
         className="mt-8 inline-flex text-sm font-semibold text-emerald transition group-hover:text-navy"
       >
-        제품 상세 보기
+        {en ? "View product details" : "제품 상세 보기"}
       </Link>
     </article>
   );

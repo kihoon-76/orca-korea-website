@@ -1,7 +1,12 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useLanguage } from "@/components/LanguageProvider";
 
 export function Hero() {
+  const { language } = useLanguage();
+  const en = language === "en";
   return (
     <section className="relative min-h-[740px] overflow-hidden bg-[#edf7f6]">
       <Image
@@ -21,26 +26,27 @@ export function Hero() {
             KOREA-BASED BIOENERGY PARTNER
           </p>
           <h1 className="mt-7 text-balance text-5xl font-bold leading-[1.12] tracking-[-0.04em] text-navy md:text-7xl">
-            지속가능한 에너지의
-            <span className="mt-2 block text-emerald">새로운 흐름을 만듭니다.</span>
+            {en ? "Creating a new flow" : "지속가능한 에너지의"}
+            <span className="mt-2 block text-emerald">{en ? "for sustainable energy." : "새로운 흐름을 만듭니다."}</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl">
-            오르카코리아는 폐식용유(UCO), 바이오중유, SAF 원료를 비롯한 바이오연료 원료를
-            글로벌 시장과 연결하는 전문 파트너입니다.
+            {en
+              ? "ORCA KOREA connects biofuel feedstocks—including used cooking oil, bio heavy oil, SAF feedstock and bio marine fuel—with global markets."
+              : "오르카코리아는 폐식용유(UCO), 바이오중유, SAF 원료와 바이오 선박유를 비롯한 바이오연료 원료를 글로벌 시장과 연결하는 전문 파트너입니다."}
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Link href="/products" className="rounded-full bg-navy px-7 py-4 text-center text-sm font-semibold text-white shadow-lg transition hover:bg-emerald">
-              제품 포트폴리오
+              {en ? "Product Portfolio" : "제품 포트폴리오"}
             </Link>
             <Link href="/about" className="rounded-full border border-slate-300 bg-white/80 px-7 py-4 text-center text-sm font-semibold text-navy transition hover:border-emerald hover:text-emerald">
-              오르카코리아 소개
+              {en ? "About ORCA KOREA" : "오르카코리아 소개"}
             </Link>
           </div>
           <div className="mt-12 grid max-w-xl grid-cols-3 gap-3">
             {[
-              ["Sourcing", "글로벌 조달"],
-              ["Quality", "품질 중심"],
-              ["Logistics", "물류 실행"],
+              ["Sourcing", en ? "Global sourcing" : "글로벌 조달"],
+              ["Quality", en ? "Quality focus" : "품질 중심"],
+              ["Certified", en ? "ISCC EU · CORSIA" : "ISCC EU · CORSIA"],
             ].map(([en, ko]) => (
               <div key={en} className="rounded-2xl border border-white bg-white/75 p-4 shadow-sm backdrop-blur">
                 <p className="text-sm font-bold text-emerald">{en}</p>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
+import { LanguageProvider } from "@/components/LanguageProvider";
 
 export const metadata: Metadata = {
   applicationName: "오르카코리아 ORCA KOREA",
@@ -28,6 +29,10 @@ export const metadata: Metadata = {
     "PFAD",
     "CNSL",
     "global trading Korea",
+    "ISCC EU",
+    "ISCC CORSIA",
+    "bio marine fuel",
+    "바이오 선박유",
   ],
   metadataBase: new URL("https://www.orca-korea.com"),
   alternates: {
@@ -71,7 +76,7 @@ const organizationStructuredData = {
   logo: "https://www.orca-korea.com/orca-logo.png",
   description:
     "한국의 바이오에너지, 바이오연료 원료 및 글로벌 무역 전문기업",
-  email: "info@orca-korea.com",
+  email: "john@orca-korea.com",
   address: [
     {
       "@type": "PostalAddress",
@@ -85,6 +90,13 @@ const organizationStructuredData = {
       streetAddress: "덕은동 IS BIZ TOWER B동 918호",
       addressLocality: "고양시 덕양구",
       addressRegion: "경기도",
+      addressCountry: "KR",
+    },
+    {
+      "@type": "PostalAddress",
+      streetAddress: "사북포리",
+      addressLocality: "밀양시",
+      addressRegion: "경상남도",
       addressCountry: "KR",
     },
   ],
@@ -104,9 +116,11 @@ export default function RootLayout({
             __html: JSON.stringify(organizationStructuredData),
           }}
         />
-        <Navbar />
-        {children}
-        <Footer />
+        <LanguageProvider>
+          <Navbar />
+          {children}
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

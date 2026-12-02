@@ -1,20 +1,19 @@
-import type { Metadata } from "next";
+"use client";
+
 import Image from "next/image";
 import { SectionHeading } from "@/components/SectionHeading";
-
-export const metadata: Metadata = {
-  title: "지속가능성",
-  description: "오르카코리아의 지속가능 조달, 추적성, 순환경제와 책임 있는 거래 원칙을 소개합니다.",
-};
+import { useLanguage } from "@/components/LanguageProvider";
 
 const pillars = [
-  ["지속가능한 조달", "폐기물·잔재물·바이오 기반 원료를 중심으로 재생연료와 순환경제 시장에 기여할 가능성을 검토합니다."],
-  ["추적성 중심", "원산지, 취급 이력, 물류와 문서를 상업적 품질을 구성하는 핵심 요소로 다룹니다."],
-  ["규정 인식", "확인되지 않은 인증을 주장하지 않으며, 구매자와 목적지의 규정 요건을 거래 과정에 반영합니다."],
-  ["순환경제", "회수 원료와 지방산계 부산물이 더 높은 가치의 에너지·산업 원료로 전환되도록 연결합니다."],
+  ["지속가능한 조달", "폐기물·잔재물·바이오 기반 원료를 중심으로 재생연료와 순환경제 시장에 기여할 가능성을 검토합니다.", "Sustainable sourcing", "We focus on waste-, residue- and bio-based materials that can contribute to renewable fuels and circular markets."],
+  ["추적성 중심", "원산지, 취급 이력과 인증 문서를 상업적 품질을 구성하는 핵심 요소로 다룹니다.", "Traceability", "Origin, handling history and certification documents are treated as core elements of commercial quality."],
+  ["ISCC 인증", "ISCC EU 및 ISCC CORSIA 인증 체계를 거래와 추적성 관리에 반영합니다.", "ISCC certification", "ISCC EU and ISCC CORSIA certification frameworks are integrated into trading and traceability management."],
+  ["순환경제", "회수 원료와 지방산계 부산물이 더 높은 가치의 에너지·산업 원료로 전환되도록 연결합니다.", "Circular economy", "We help recovered materials and fatty-acid by-products move into higher-value energy and industrial uses."],
 ];
 
 export default function SustainabilityPage() {
+  const { language } = useLanguage();
+  const en = language === "en";
   return (
     <main>
       <section className="relative min-h-[520px] overflow-hidden bg-navy text-white">
@@ -23,19 +22,19 @@ export default function SustainabilityPage() {
         <div className="relative mx-auto flex min-h-[520px] max-w-7xl items-end px-5 py-20 lg:px-8">
           <SectionHeading
             eyebrow="SUSTAINABILITY"
-            title="지속가능성을 거래의 기본 기준으로"
-            description="책임 있는 조달, 품질 검토, 추적성 인식과 투명한 문서 관리로 재생연료 공급망의 신뢰를 높입니다."
+            title={en ? "Sustainability as a working standard" : "지속가능성을 거래의 기본 기준으로"}
+            description={en ? "Responsible sourcing, quality review, traceability and transparent certification records strengthen renewable fuel supply chains." : "책임 있는 조달, 품질 검토, 추적성과 투명한 인증 문서 관리로 재생연료 공급망의 신뢰를 높입니다."}
             theme="dark"
           />
         </div>
       </section>
       <section className="bg-white px-5 py-24 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2">
-          {pillars.map(([title, text], index) => (
+          {pillars.map(([title, text, titleEn, textEn], index) => (
             <article key={title} className="rounded-3xl border border-slate-200 bg-mist p-8">
               <p className="text-sm font-bold text-emerald">0{index + 1}</p>
-              <h2 className="mt-5 text-3xl font-bold text-navy">{title}</h2>
-              <p className="mt-4 text-base leading-8 text-slate-600">{text}</p>
+              <h2 className="mt-5 text-3xl font-bold text-navy">{en ? titleEn : title}</h2>
+              <p className="mt-4 text-base leading-8 text-slate-600">{en ? textEn : text}</p>
             </article>
           ))}
         </div>
@@ -47,8 +46,8 @@ export default function SustainabilityPage() {
           </div>
           <SectionHeading
             eyebrow="WORKING STANDARD"
-            title="말이 아닌 과정으로 실천합니다."
-            description="재생연료 수요가 성장할수록 제품 적합성, 원산지 문서, 오염 관리와 거래 실행의 중요성도 커집니다. 오르카코리아는 지속가능성을 모든 상업적 협의에 적용해야 할 실무 기준으로 생각합니다."
+            title={en ? "Certification supported by real processes" : "인증을 실무 과정으로 이어갑니다."}
+            description={en ? "As renewable fuel demand grows, product suitability, origin records, contamination control and certification become increasingly important. ORCA KOREA holds valid ISCC EU and ISCC CORSIA certifications." : "재생연료 수요가 성장할수록 제품 적합성, 원산지 문서, 오염 관리와 인증의 중요성도 커집니다. 오르카코리아는 유효한 ISCC EU 및 ISCC CORSIA 인증을 보유하고 있습니다."}
           />
         </div>
       </section>

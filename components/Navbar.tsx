@@ -5,10 +5,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { navItems } from "@/data/site";
+import { LanguageSwitcher, useLanguage } from "@/components/LanguageProvider";
 
 export function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const { language } = useLanguage();
+  const en = language === "en";
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 shadow-[0_12px_40px_rgba(10,36,49,0.08)] backdrop-blur-xl">
@@ -43,22 +46,25 @@ export function Navbar() {
                   active ? "text-emerald" : "text-slate-700"
                 }`}
               >
-                {item.label}
+                {en ? item.labelEn : item.label}
               </Link>
             );
           })}
+        </div>
+        <div className="hidden xl:block">
+          <LanguageSwitcher compact />
         </div>
 
         <Link
           href="/contact"
           className="hidden rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald lg:inline-flex"
         >
-          제품·거래 문의
+          {en ? "Trade Inquiry" : "제품·거래 문의"}
         </Link>
 
         <button
           type="button"
-          aria-label="메뉴 열기"
+          aria-label={en ? "Open menu" : "메뉴 열기"}
           aria-expanded={open}
           className="grid h-11 w-11 place-items-center rounded-full border border-slate-200 bg-white lg:hidden"
           onClick={() => setOpen((value) => !value)}
@@ -83,7 +89,7 @@ export function Navbar() {
                 }`}
                 onClick={() => setOpen(false)}
               >
-                {item.label}
+                {en ? item.labelEn : item.label}
               </Link>
             ))}
             <Link
@@ -91,8 +97,11 @@ export function Navbar() {
               className="mt-2 rounded-xl bg-navy px-4 py-3 text-center text-sm font-semibold text-white"
               onClick={() => setOpen(false)}
             >
-              제품·거래 문의
+              {en ? "Trade Inquiry" : "제품·거래 문의"}
             </Link>
+            <div className="mt-3">
+              <LanguageSwitcher />
+            </div>
           </div>
         </div>
       ) : null}

@@ -96,7 +96,88 @@ export const products: Product[] = [
     slug: "saf-feedstock",
     description: "지속가능항공유 공급망에 적용 가능한 폐기물·잔재물 기반 원료 후보군입니다.",
     applications: ["SAF 생산", "재생연료", "저탄소 연료 공급망"],
-    sourcing: "확인되지 않은 인증을 주장하지 않으며, 추적성과 규정 요건을 중심으로 거래 가능성을 검토합니다.",
-    quality: "원산지 기록, 오염 관리, 추적성 및 규정 준수 문서를 중점적으로 확인합니다.",
+    sourcing: "ISCC EU 및 ISCC CORSIA 인증 체계를 바탕으로 추적성과 규정 요건을 중심으로 거래 가능성을 검토합니다.",
+    quality: "원산지 기록, 오염 관리, 추적성 및 인증·규정 준수 문서를 중점적으로 확인합니다.",
+  },
+  {
+    name: "바이오 선박유",
+    enName: "Bio Marine Fuel",
+    slug: "bio-marine-fuel",
+    description: "선박의 탄소배출 저감을 위해 바이오 기반 원료를 활용하는 친환경 선박 연료입니다.",
+    applications: ["바이오 벙커 연료", "선박용 혼합유", "해운 탈탄소"],
+    sourcing: "수요처 규격과 적용 시장에 맞춰 바이오 기반 원료 및 블렌딩 조건을 검토합니다.",
+    quality: "점도, 밀도, 수분, 황분, 안정성 및 구매자 요구 규격을 중심으로 확인합니다.",
   },
 ];
+
+export const productEnglish: Record<
+  string,
+  { description: string; applications: string[]; sourcing: string; quality: string }
+> = {
+  uco: {
+    description: "Recovered cooking oil feedstock used in biodiesel, renewable diesel and sustainable aviation fuel production.",
+    applications: ["Biodiesel", "Renewable diesel", "SAF feedstock"],
+    sourcing: "Supply is discussed through collection and trading channels with attention to origin, handling history and export documentation.",
+    quality: "Moisture, impurities, FFA, contamination control and shipment consistency are reviewed.",
+  },
+  "biodiesel-pitch": {
+    description: "A biodiesel production by-product used in industrial and energy applications.",
+    applications: ["Industrial fuel", "Processing feedstock", "Blending"],
+    sourcing: "Availability is discussed through reviewed supply channels and project-specific commercial terms.",
+    quality: "Shipment specifications are reviewed through representative samples and consistent documentation.",
+  },
+  "bio-heavy-oil": {
+    description: "Bio-based heavy oil used for power generation and industrial energy applications.",
+    applications: ["Power generation", "Industrial boilers", "Energy recovery"],
+    sourcing: "Domestic and international supply programs are discussed in line with applicable regulations and buyer requirements.",
+    quality: "Calorific value, moisture, ash, sulfur, viscosity and handling characteristics are reviewed.",
+  },
+  "acid-oil": {
+    description: "A fatty-acid-rich oil stream used in oleochemical, biofuel and industrial processing markets.",
+    applications: ["Biodiesel feedstock", "Oleochemicals", "Industrial processing"],
+    sourcing: "Supply is coordinated through refining and processing networks according to buyer shipment terms.",
+    quality: "FFA, moisture, impurities, color and loading condition are reviewed.",
+  },
+  pfad: {
+    description: "Palm Fatty Acid Distillate for biofuel, oleochemical, soap and industrial markets.",
+    applications: ["Biofuel feedstock", "Oleochemicals", "Soap and industrial uses"],
+    sourcing: "Regional supply channels are reviewed with responsible sourcing and documentation requirements in mind.",
+    quality: "FFA, moisture, impurities, color and agreed cargo specifications are reviewed.",
+  },
+  cnsl: {
+    description: "A renewable industrial raw material used in resins, friction materials, coatings and fuels.",
+    applications: ["Resins", "Friction materials", "Coatings", "Industrial fuel"],
+    sourcing: "International trade is supported through supplier networks and container or bulk shipment planning.",
+    quality: "Cardanol content, moisture, impurities, acidity and packaging condition are reviewed.",
+  },
+  "mixed-fatty-acid": {
+    description: "Mixed fatty acid streams for industrial, oleochemical and biofuel-oriented processing.",
+    applications: ["Oleochemicals", "Biodiesel feedstock", "Industrial blending"],
+    sourcing: "Supply terms are structured by origin, grade, logistics mode and target specification.",
+    quality: "Composition, moisture, impurities, FFA and buyer-approved parameters are reviewed.",
+  },
+  "animal-fat-oil": {
+    description: "Rendered animal fat oil feedstock for biofuel and industrial markets, subject to origin and regulatory requirements.",
+    applications: ["Biodiesel", "Renewable diesel", "Industrial processing"],
+    sourcing: "Origin, handling, documentation and applicable import rules are carefully reviewed.",
+    quality: "FFA, MIU, titer, moisture, impurities and traceability records are reviewed.",
+  },
+  "vegetable-fat-oil": {
+    description: "Vegetable fat oil streams for biofuel, oleochemical and industrial processing uses.",
+    applications: ["Biofuel feedstock", "Oleochemicals", "Industrial uses"],
+    sourcing: "Sourcing structures are discussed across Asian and global markets according to buyer needs.",
+    quality: "Moisture, impurities, FFA and handling condition are reviewed by lot.",
+  },
+  "saf-feedstock": {
+    description: "Waste- and residue-based feedstock candidates for sustainable aviation fuel supply chains.",
+    applications: ["SAF production", "Renewable fuels", "Low-carbon fuel supply chains"],
+    sourcing: "Trade opportunities are reviewed under the ISCC EU and ISCC CORSIA certification frameworks with a focus on traceability and regulatory requirements.",
+    quality: "Origin records, contamination control, traceability and certification documentation are central to every review.",
+  },
+  "bio-marine-fuel": {
+    description: "A lower-carbon marine fuel using bio-based feedstocks to support shipping decarbonization.",
+    applications: ["Bio-bunker fuel", "Marine fuel blends", "Shipping decarbonization"],
+    sourcing: "Bio-based feedstocks and blending conditions are reviewed against buyer specifications and target markets.",
+    quality: "Viscosity, density, moisture, sulfur, stability and buyer requirements are reviewed.",
+  },
+};
