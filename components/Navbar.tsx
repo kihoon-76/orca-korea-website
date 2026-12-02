@@ -35,7 +35,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-5 lg:flex xl:gap-7">
+        <div className="hidden items-center gap-3 lg:flex xl:gap-6">
           {navItems.map((item) => {
             const active = pathname === item.href;
             return (
@@ -51,30 +51,33 @@ export function Navbar() {
             );
           })}
         </div>
-        <div className="hidden xl:block">
+        <div className="hidden lg:block">
           <LanguageSwitcher compact />
         </div>
 
         <Link
           href="/contact"
-          className="hidden rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald lg:inline-flex"
+          className="hidden rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald xl:inline-flex"
         >
           {en ? "Trade Inquiry" : "제품·거래 문의"}
         </Link>
 
-        <button
-          type="button"
-          aria-label={en ? "Open menu" : "메뉴 열기"}
-          aria-expanded={open}
-          className="grid h-11 w-11 place-items-center rounded-full border border-slate-200 bg-white lg:hidden"
-          onClick={() => setOpen((value) => !value)}
-        >
-          <span className="space-y-1.5">
-            <span className="block h-0.5 w-5 bg-navy" />
-            <span className="block h-0.5 w-5 bg-navy" />
-            <span className="block h-0.5 w-5 bg-navy" />
-          </span>
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <LanguageSwitcher compact />
+          <button
+            type="button"
+            aria-label={en ? "Open menu" : "메뉴 열기"}
+            aria-expanded={open}
+            className="grid h-11 w-11 place-items-center rounded-full border border-slate-200 bg-white"
+            onClick={() => setOpen((value) => !value)}
+          >
+            <span className="space-y-1.5">
+              <span className="block h-0.5 w-5 bg-navy" />
+              <span className="block h-0.5 w-5 bg-navy" />
+              <span className="block h-0.5 w-5 bg-navy" />
+            </span>
+          </button>
+        </div>
       </nav>
 
       {open ? (
@@ -99,9 +102,6 @@ export function Navbar() {
             >
               {en ? "Trade Inquiry" : "제품·거래 문의"}
             </Link>
-            <div className="mt-3">
-              <LanguageSwitcher />
-            </div>
           </div>
         </div>
       ) : null}
