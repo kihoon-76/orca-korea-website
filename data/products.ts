@@ -1,5 +1,6 @@
 export type Product = {
   name: string;
+  enName: string;
   slug: string;
   description: string;
   applications: string[];
@@ -9,113 +10,93 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    name: "Used Cooking Oil (UCO)",
+    name: "폐식용유",
+    enName: "Used Cooking Oil (UCO)",
     slug: "uco",
-    description:
-      "Recovered cooking oil feedstock for biodiesel, renewable diesel, and sustainable aviation fuel supply chains.",
-    applications: ["Biodiesel", "Renewable diesel", "SAF feedstock pathways"],
-    sourcing:
-      "Sourced through collection and trading channels with attention to origin, handling, and export documentation.",
-    quality:
-      "Quality discussions focus on moisture, impurities, FFA, contamination control, and shipment consistency.",
+    description: "바이오디젤·재생디젤·지속가능항공유 생산에 활용되는 회수 식용유 기반 원료입니다.",
+    applications: ["바이오디젤", "재생디젤", "SAF 원료"],
+    sourcing: "원산지, 취급 이력, 수출 서류를 고려한 수거·트레이딩 채널을 통해 공급을 협의합니다.",
+    quality: "수분, 불순물, FFA, 오염 관리 및 선적 단위의 품질 일관성을 검토합니다.",
   },
   {
-    name: "Biodiesel Pitch",
+    name: "바이오디젤 피치",
+    enName: "Biodiesel Pitch",
     slug: "biodiesel-pitch",
-    description:
-      "A biodiesel industry by-product traded for downstream industrial and energy-related uses.",
-    applications: ["Industrial fuel use", "Processing feedstock", "Blending applications"],
-    sourcing:
-      "Available through qualified supply channels and project-based trading arrangements.",
-    quality:
-      "Specifications are reviewed by shipment, with emphasis on stable documentation and representative sampling.",
+    description: "바이오디젤 생산 공정에서 발생하며 산업 및 에너지 분야에 활용되는 원료입니다.",
+    applications: ["산업용 연료", "공정 원료", "블렌딩"],
+    sourcing: "검토된 공급 채널과 프로젝트별 거래 조건을 기반으로 공급 가능성을 협의합니다.",
+    quality: "대표 샘플과 안정적인 문서 관리를 바탕으로 선적별 규격을 확인합니다.",
   },
   {
-    name: "Bio Heavy Oil",
+    name: "바이오중유",
+    enName: "Bio Heavy Oil",
     slug: "bio-heavy-oil",
-    description:
-      "Bio-based heavy oil for power generation and industrial energy applications where approved by the buyer's market.",
-    applications: ["Power generation", "Industrial boilers", "Energy recovery"],
-    sourcing:
-      "Trading programs can support domestic and international requirements subject to applicable regulations.",
-    quality:
-      "Typical review areas include calorific value, water content, ash, sulfur, viscosity, and handling properties.",
+    description: "발전 및 산업 에너지 용도로 활용되는 바이오 기반 중유입니다.",
+    applications: ["발전", "산업용 보일러", "에너지 회수"],
+    sourcing: "관련 규정과 수요처 조건에 맞춰 국내외 공급 프로그램을 협의합니다.",
+    quality: "발열량, 수분, 회분, 황분, 점도 및 취급 특성을 중심으로 검토합니다.",
   },
   {
-    name: "Acid Oil",
+    name: "애시드 오일",
+    enName: "Acid Oil",
     slug: "acid-oil",
-    description:
-      "Fatty acid-rich oil stream used in oleochemical, biofuel, and industrial processing markets.",
-    applications: ["Biodiesel feedstock", "Oleochemical production", "Industrial processing"],
-    sourcing:
-      "Sourced from refinery and processing networks with shipment terms aligned to buyer requirements.",
-    quality:
-      "Quality checks may include FFA profile, moisture, impurities, color, and loading condition.",
+    description: "올레오케미컬·바이오연료·산업 공정에 활용되는 지방산 함유 오일입니다.",
+    applications: ["바이오디젤 원료", "올레오케미컬", "산업 공정"],
+    sourcing: "정제 및 가공 네트워크를 통해 구매자의 선적 조건에 맞춰 공급을 협의합니다.",
+    quality: "FFA, 수분, 불순물, 색상 및 적재 상태 등을 확인합니다.",
   },
   {
-    name: "PFAD",
+    name: "팜지방산 증류물",
+    enName: "PFAD",
     slug: "pfad",
-    description:
-      "Palm Fatty Acid Distillate traded for biofuel, oleochemical, soap, and industrial markets.",
-    applications: ["Biofuel feedstock", "Oleochemicals", "Soap and industrial uses"],
-    sourcing:
-      "Procured through regional supply channels with responsible sourcing and documentation considerations.",
-    quality:
-      "Commercial review includes FFA, moisture, impurities, color, and agreed cargo specifications.",
+    description: "바이오연료·올레오케미컬·비누 및 산업 시장에서 활용되는 팜지방산 증류물입니다.",
+    applications: ["바이오연료 원료", "올레오케미컬", "비누·산업용"],
+    sourcing: "책임 있는 조달과 문서 요건을 고려해 지역 공급 채널을 통해 협의합니다.",
+    quality: "FFA, 수분, 불순물, 색상 및 합의된 화물 규격을 확인합니다.",
   },
   {
-    name: "CNSL",
+    name: "캐슈넛쉘액",
+    enName: "CNSL",
     slug: "cnsl",
-    description:
-      "Cashew Nut Shell Liquid, a renewable industrial raw material used in resins, friction materials, coatings, and fuels.",
-    applications: ["Resins", "Friction materials", "Coatings", "Industrial fuel"],
-    sourcing:
-      "Traded internationally through supplier relationships and shipment planning for container or bulk movements.",
-    quality:
-      "Specification work can address cardanol content, moisture, impurities, acidity, and packaging condition.",
+    description: "수지·마찰재·코팅·연료 분야에 쓰이는 재생 가능한 산업 원료입니다.",
+    applications: ["수지", "마찰재", "코팅", "산업용 연료"],
+    sourcing: "공급사 네트워크와 컨테이너·벌크 선적 계획을 기반으로 국제 거래를 지원합니다.",
+    quality: "카다놀 함량, 수분, 불순물, 산도 및 포장 상태를 검토합니다.",
   },
   {
-    name: "Mixed Fatty Acid",
+    name: "혼합 지방산",
+    enName: "Mixed Fatty Acid",
     slug: "mixed-fatty-acid",
-    description:
-      "Mixed fatty acid streams for industrial, oleochemical, and biofuel-oriented processing.",
-    applications: ["Oleochemicals", "Biodiesel feedstock", "Industrial blending"],
-    sourcing:
-      "Supply is arranged according to origin, grade, logistics mode, and target specifications.",
-    quality:
-      "Shipment review focuses on composition, moisture, impurities, FFA, and buyer-approved parameters.",
+    description: "산업·올레오케미컬·바이오연료 공정에 활용되는 혼합 지방산 원료입니다.",
+    applications: ["올레오케미컬", "바이오디젤 원료", "산업용 블렌딩"],
+    sourcing: "원산지, 등급, 물류 방식 및 목표 규격에 따라 공급 조건을 구성합니다.",
+    quality: "조성, 수분, 불순물, FFA 및 구매자 승인 기준을 중심으로 검토합니다.",
   },
   {
-    name: "Animal Fat Oil",
+    name: "동물성 유지",
+    enName: "Animal Fat Oil",
     slug: "animal-fat-oil",
-    description:
-      "Rendered animal fat oil feedstock for biofuel and industrial markets, subject to origin and compliance requirements.",
-    applications: ["Biodiesel", "Renewable diesel", "Industrial processing"],
-    sourcing:
-      "Trading is handled with careful review of origin, handling, documentation, and applicable import rules.",
-    quality:
-      "Common quality points include FFA, MIU, titer, moisture, impurities, and traceability records.",
+    description: "원산지와 규정 요건을 확인해 바이오연료 및 산업 시장에 공급하는 동물성 유지 원료입니다.",
+    applications: ["바이오디젤", "재생디젤", "산업 공정"],
+    sourcing: "원산지, 취급, 문서 및 수입 규정을 신중히 검토해 거래합니다.",
+    quality: "FFA, MIU, 융점, 수분, 불순물 및 추적성 자료를 확인합니다.",
   },
   {
-    name: "Vegetable Fat Oil",
+    name: "식물성 유지",
+    enName: "Vegetable Fat Oil",
     slug: "vegetable-fat-oil",
-    description:
-      "Vegetable fat oil streams traded for biofuel, oleochemical, and industrial processing uses.",
-    applications: ["Biofuel feedstock", "Oleochemicals", "Industrial applications"],
-    sourcing:
-      "Sourcing programs can be structured across Asian and global supply markets depending on buyer needs.",
-    quality:
-      "Specifications are coordinated by lot, including moisture, impurities, FFA, and handling condition.",
+    description: "바이오연료·올레오케미컬·산업 공정에 활용되는 식물성 유지 원료입니다.",
+    applications: ["바이오연료 원료", "올레오케미컬", "산업용"],
+    sourcing: "구매자 수요에 따라 아시아 및 글로벌 공급 시장에서 조달 구조를 협의합니다.",
+    quality: "로트별 수분, 불순물, FFA 및 취급 상태를 확인합니다.",
   },
   {
-    name: "SAF Feedstock",
+    name: "지속가능항공유 원료",
+    enName: "SAF Feedstock",
     slug: "saf-feedstock",
-    description:
-      "Eligible waste and residue-based feedstock candidates for sustainable aviation fuel supply chains.",
-    applications: ["SAF pathways", "Renewable fuels", "Low-carbon fuel supply chains"],
-    sourcing:
-      "ORCA KOREA supports feedstock trading conversations with an ISCC-ready mindset without claiming certification unless confirmed.",
-    quality:
-      "Traceability, origin records, contamination control, and compliance documentation are central to each discussion.",
+    description: "지속가능항공유 공급망에 적용 가능한 폐기물·잔재물 기반 원료 후보군입니다.",
+    applications: ["SAF 생산", "재생연료", "저탄소 연료 공급망"],
+    sourcing: "확인되지 않은 인증을 주장하지 않으며, 추적성과 규정 요건을 중심으로 거래 가능성을 검토합니다.",
+    quality: "원산지 기록, 오염 관리, 추적성 및 규정 준수 문서를 중점적으로 확인합니다.",
   },
 ];

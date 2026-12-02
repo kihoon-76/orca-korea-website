@@ -20,15 +20,15 @@ export function SectionHeading({
     <div className={isCenter ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       {eyebrow ? (
         <p
-          className={`mb-4 text-sm font-semibold uppercase tracking-[0.22em] ${
-            isDark ? "text-mint" : "text-forest"
+          className={`mb-4 text-sm font-bold tracking-[0.14em] ${
+            isDark ? "text-mint" : "text-emerald"
           }`}
         >
           {eyebrow}
         </p>
       ) : null}
       <h2
-        className={`text-balance text-3xl font-semibold leading-tight md:text-5xl ${
+        className={`text-balance text-3xl font-bold leading-[1.2] tracking-[-0.03em] md:text-5xl ${
           isDark ? "text-white" : "text-navy"
         }`}
       >
@@ -37,7 +37,7 @@ export function SectionHeading({
       {description ? (
         <p
           className={`mt-5 text-base leading-8 md:text-lg ${
-            isDark ? "text-white/72" : "text-slate-600"
+            isDark ? "text-white/74" : "text-slate-600"
           }`}
         >
           {description}

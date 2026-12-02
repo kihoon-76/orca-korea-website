@@ -1,64 +1,50 @@
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-navy text-white">
-      <div className="absolute inset-0 hero-grid opacity-80" />
-      <div className="absolute inset-y-0 right-0 hidden w-1/2 energy-orbit opacity-90 lg:block" />
-      <div className="relative mx-auto grid min-h-[720px] max-w-7xl items-center gap-12 px-5 py-20 md:py-28 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
-        <div>
-          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.24em] text-mint">
-            Korea-based bioenergy trading company
+    <section className="relative min-h-[740px] overflow-hidden bg-[#edf7f6]">
+      <Image
+        src="/hero-bioenergy-port.webp"
+        alt="친환경 바이오에너지 저장시설과 글로벌 물류 항만"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-[58%_center]"
+      />
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.98)_0%,rgba(255,255,255,0.94)_34%,rgba(255,255,255,0.5)_58%,rgba(255,255,255,0.05)_100%)]" />
+      <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-white to-transparent" />
+
+      <div className="relative mx-auto flex min-h-[740px] max-w-7xl items-center px-5 py-24 lg:px-8">
+        <div className="max-w-2xl">
+          <p className="inline-flex rounded-full border border-emerald/20 bg-white/80 px-4 py-2 text-sm font-bold tracking-[0.08em] text-emerald shadow-sm backdrop-blur">
+            KOREA-BASED BIOENERGY PARTNER
           </p>
-          <div className="max-w-xl rounded-xl border border-white/18 bg-white p-6 shadow-premium md:p-8">
-            <Image
-              src="/orca-logo.png"
-              alt="오르카코리아 ORCA KOREA"
-              width={548}
-              height={326}
-              priority
-              className="h-auto w-full object-contain"
-            />
-          </div>
-          <p className="mt-7 max-w-2xl text-lg leading-8 text-white/74 md:text-xl">
-            오르카코리아(ORCA KOREA)는 신뢰할 수 있는 바이오연료 원료와 글로벌
-            파트너를 연결합니다. We support sustainable sourcing, quality-focused
-            trading, and international market expertise.
+          <h1 className="mt-7 text-balance text-5xl font-bold leading-[1.12] tracking-[-0.04em] text-navy md:text-7xl">
+            지속가능한 에너지의
+            <span className="mt-2 block text-emerald">새로운 흐름을 만듭니다.</span>
+          </h1>
+          <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl">
+            오르카코리아는 폐식용유(UCO), 바이오중유, SAF 원료를 비롯한 바이오연료 원료를
+            글로벌 시장과 연결하는 전문 파트너입니다.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/products"
-              className="rounded-md bg-mint px-6 py-3 text-center text-sm font-semibold text-navy transition hover:bg-white"
-            >
-              Explore Products
+            <Link href="/products" className="rounded-full bg-navy px-7 py-4 text-center text-sm font-semibold text-white shadow-lg transition hover:bg-emerald">
+              제품 포트폴리오
             </Link>
-            <Link
-              href="/contact"
-              className="rounded-md border border-white/22 px-6 py-3 text-center text-sm font-semibold text-white transition hover:border-gold hover:text-gold"
-            >
-              Contact Our Trading Team
+            <Link href="/about" className="rounded-full border border-slate-300 bg-white/80 px-7 py-4 text-center text-sm font-semibold text-navy transition hover:border-emerald hover:text-emerald">
+              오르카코리아 소개
             </Link>
           </div>
-        </div>
-        <div className="relative">
-          <div className="rounded-lg border border-white/12 bg-white/8 p-7 shadow-premium backdrop-blur-md md:p-9">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">
-              오르카코리아 · ORCA KOREA
-            </p>
-            <h1 className="mt-5 text-balance text-4xl font-semibold leading-tight text-white md:text-6xl">
-              오르카코리아 | Sustainable Bioenergy Feedstocks. Global Trading Expertise.
-            </h1>
-            <p className="mt-6 text-base leading-8 text-white/70">
-              Feedstock trading, quality control, and global logistics support for
-              biofuel-related raw materials across international markets.
-            </p>
-          </div>
-          <div className="mt-5 grid grid-cols-3 gap-3">
-            {["Korea", "Asia", "Global"].map((item) => (
-              <div key={item} className="rounded-md border border-white/10 bg-white/8 px-4 py-5 text-center">
-                <p className="text-sm font-semibold text-white">{item}</p>
-                <p className="mt-1 text-xs text-white/48">Trading network</p>
+          <div className="mt-12 grid max-w-xl grid-cols-3 gap-3">
+            {[
+              ["Sourcing", "글로벌 조달"],
+              ["Quality", "품질 중심"],
+              ["Logistics", "물류 실행"],
+            ].map(([en, ko]) => (
+              <div key={en} className="rounded-2xl border border-white bg-white/75 p-4 shadow-sm backdrop-blur">
+                <p className="text-sm font-bold text-emerald">{en}</p>
+                <p className="mt-1 text-sm text-slate-600">{ko}</p>
               </div>
             ))}
           </div>

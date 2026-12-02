@@ -10,15 +10,21 @@ const config: Config = {
     extend: {
       colors: {
         ink: "#07131f",
-        navy: "#0b1b2b",
+        navy: "#0b2734",
         ocean: "#123348",
         forest: "#0f3a32",
         mint: "#28b69a",
+        emerald: "#087f70",
+        seafoam: "#e7f6f2",
         gold: "#c9a45b",
-        mist: "#eef5f1",
+        mist: "#f4f8f7",
       },
       fontFamily: {
         sans: [
+          "Pretendard",
+          "Noto Sans KR",
+          "Apple SD Gothic Neo",
+          "Malgun Gothic",
           "Inter",
           "ui-sans-serif",
           "system-ui",
@@ -28,7 +34,7 @@ const config: Config = {
         ],
       },
       boxShadow: {
-        premium: "0 24px 80px rgba(7, 19, 31, 0.16)",
+        premium: "0 24px 80px rgba(7, 35, 45, 0.12)",
       },
     },
   },

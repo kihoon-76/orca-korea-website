@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | ORCA KOREA",
   },
   description:
-    "오르카코리아(ORCA KOREA)는 바이오에너지, 바이오연료 원료 및 글로벌 무역을 전문으로 하는 한국 기업입니다.",
+    "오르카코리아(ORCA KOREA)는 폐식용유, 바이오중유, SAF 원료 등 바이오연료 원료와 글로벌 무역을 전문으로 하는 한국 기업입니다.",
   keywords: [
     "오르카코리아",
     "오르카 코리아",
@@ -51,6 +51,14 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     alternateLocale: ["en_US"],
     type: "website",
+    images: [
+      {
+        url: "/hero-bioenergy-port.webp",
+        width: 1752,
+        height: 931,
+        alt: "ORCA KOREA 바이오에너지와 글로벌 무역",
+      },
+    ],
   },
 };
 
@@ -63,6 +71,23 @@ const organizationStructuredData = {
   logo: "https://www.orca-korea.com/orca-logo.png",
   description:
     "한국의 바이오에너지, 바이오연료 원료 및 글로벌 무역 전문기업",
+  email: "info@orca-korea.com",
+  address: [
+    {
+      "@type": "PostalAddress",
+      streetAddress: "물금읍 백호1길 9, KM빌딩 305호",
+      addressLocality: "양산시",
+      addressRegion: "경상남도",
+      addressCountry: "KR",
+    },
+    {
+      "@type": "PostalAddress",
+      streetAddress: "덕은동 IS BIZ TOWER B동 918호",
+      addressLocality: "고양시 덕양구",
+      addressRegion: "경기도",
+      addressCountry: "KR",
+    },
+  ],
 };
 
 export default function RootLayout({
