@@ -20,8 +20,32 @@ export function Hero() {
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.98)_0%,rgba(255,255,255,0.94)_34%,rgba(255,255,255,0.5)_58%,rgba(255,255,255,0.05)_100%)]" />
       <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-white to-transparent" />
 
+      <div className="pointer-events-none absolute right-[4%] top-16 hidden lg:block xl:right-[7%] xl:top-20">
+        <div className="relative overflow-hidden rounded-[2rem] border border-white/80 bg-white/90 p-5 shadow-[0_24px_70px_rgba(10,36,49,0.18)] backdrop-blur-xl xl:p-7">
+          <div className="absolute -right-12 -top-12 h-32 w-32 rounded-full bg-emerald/10 blur-2xl" />
+          <Image
+            src="/orca-logo.png"
+            alt="ORCA KOREA 범고래 로고"
+            width={460}
+            height={329}
+            priority
+            className="relative h-auto w-64 object-contain xl:w-96"
+          />
+        </div>
+      </div>
+
       <div className="relative mx-auto flex min-h-[740px] max-w-7xl items-center px-5 py-24 lg:px-8">
         <div className="max-w-2xl">
+          <div className="mb-8 w-56 overflow-hidden rounded-3xl border border-white/80 bg-white/90 p-4 shadow-[0_18px_50px_rgba(10,36,49,0.16)] backdrop-blur lg:hidden">
+            <Image
+              src="/orca-logo.png"
+              alt="ORCA KOREA 범고래 로고"
+              width={320}
+              height={229}
+              priority
+              className="h-auto w-full object-contain"
+            />
+          </div>
           <p className="inline-flex rounded-full border border-emerald/20 bg-white/80 px-4 py-2 text-sm font-bold tracking-[0.08em] text-emerald shadow-sm backdrop-blur">
             KOREA-BASED BIOENERGY PARTNER
           </p>
