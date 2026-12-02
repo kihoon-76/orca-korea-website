@@ -48,22 +48,29 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "오르카코리아 | ORCA KOREA",
+    title: "ORCA KOREA | Sustainable Biofuels & Global Trading",
     description:
-      "한국의 바이오에너지 원료 및 글로벌 무역 전문기업 오르카코리아입니다.",
+      "ORCA KOREA specializes in ISCC-certified biofuel feedstocks, sustainable aviation fuel, bio marine fuel, and global trading.",
     url: "https://www.orca-korea.com",
     siteName: "ORCA KOREA",
-    locale: "ko_KR",
-    alternateLocale: ["en_US"],
+    locale: "en_US",
+    alternateLocale: ["ko_KR"],
     type: "website",
     images: [
       {
         url: "/hero-bioenergy-port.webp",
         width: 1752,
         height: 931,
-        alt: "ORCA KOREA 바이오에너지와 글로벌 무역",
+        alt: "ORCA KOREA sustainable biofuels and global trading",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ORCA KOREA | Sustainable Biofuels & Global Trading",
+    description:
+      "ISCC-certified biofuel feedstocks, sustainable aviation fuel, bio marine fuel, and global trading.",
+    images: ["/hero-bioenergy-port.webp"],
   },
 };
 
