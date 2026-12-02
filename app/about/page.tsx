@@ -17,7 +17,7 @@ export default function AboutPage() {
   return (
     <main>
       <section className="relative min-h-[570px] overflow-hidden bg-navy text-white">
-        <Image src="/about-conference.webp" alt="글로벌 바이오연료 콘퍼런스에서 발표하는 오르카코리아" fill priority sizes="100vw" className="object-cover object-center" />
+        <Image src="/about-conference-enhanced.webp" alt="글로벌 바이오연료 콘퍼런스에서 발표하는 오르카코리아" fill priority sizes="100vw" className="object-cover object-center" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/68 to-navy/15" />
         <div className="relative mx-auto flex min-h-[570px] max-w-7xl items-end px-5 py-20 lg:px-8">
           <div className="max-w-3xl">
@@ -45,7 +45,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="relative min-h-[470px] overflow-hidden rounded-[2.5rem]">
-            <Image src="/global-team.webp" alt="Argus Biofuel Conference 2026의 오르카코리아 팀" fill sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+            <Image src="/global-team-enhanced.webp" alt="Argus Biofuel Conference 2026의 오르카코리아 팀" fill sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
             <div className="absolute inset-x-5 bottom-5 rounded-2xl bg-navy/85 p-5 shadow-xl backdrop-blur">
               <p className="text-sm font-bold text-white">ARGUS BIOFUEL CONFERENCE 2026</p>
               <p className="mt-1 text-sm font-semibold leading-6 text-white">{en ? "ORCA KOREA meeting global industry partners" : "글로벌 업계 파트너와 만나는 오르카코리아 현장"}</p>

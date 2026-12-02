@@ -166,7 +166,7 @@ export default function Home() {
           <div className="mt-14 space-y-8">
             <figure className="overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2 shadow-[0_24px_60px_rgba(10,36,49,0.12)] sm:p-3">
               <Image
-                src="/global-team.webp"
+                src="/global-team-enhanced.webp"
                 alt={en ? "ORCA KOREA team at a global biofuel conference" : "글로벌 바이오연료 콘퍼런스에 참가한 오르카코리아 팀"}
                 width={748}
                 height={462}
@@ -176,7 +176,7 @@ export default function Home() {
             </figure>
             <figure className="mx-auto w-full max-w-4xl overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2 shadow-[0_24px_60px_rgba(10,36,49,0.12)] sm:p-3">
               <Image
-                src="/about-conference.webp"
+                src="/about-conference-enhanced.webp"
                 alt={en ? "ORCA KOREA presentation at Argus Biofuels & Feedstocks Asia Conference" : "Argus Biofuels & Feedstocks Asia Conference에서 발표하는 오르카코리아"}
                 width={2200}
                 height={2934}
